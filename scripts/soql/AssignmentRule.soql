@@ -1,0 +1,1 @@
+SELECT Id, Name, SobjectType, Active, CreatedDate FROM AssignmentRule ORDER BY CreatedDate ASC

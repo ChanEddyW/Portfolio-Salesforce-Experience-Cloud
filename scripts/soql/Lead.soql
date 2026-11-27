@@ -1,0 +1,1 @@
+SELECT Id, FirstName, LastName, Company, Email, Phone, LinkedIn_Profile_URL__c, Message__c, Status, LeadSource, IsConverted, IsDeleted, ConvertedAccountId, ConvertedContactId, ConvertedOpportunityId, OwnerId, ConvertedDate, CreatedDate FROM Lead ORDER BY CreatedDate ASC

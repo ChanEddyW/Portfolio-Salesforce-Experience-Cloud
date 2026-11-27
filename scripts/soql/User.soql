@@ -1,0 +1,1 @@
+SELECT Id, FirstName, LastName, Username, Email, Profile.Name, ProfileId, UserRoleId, CreatedDate FROM User ORDER BY CreatedDate ASC

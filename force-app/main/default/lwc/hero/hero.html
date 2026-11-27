@@ -1,0 +1,41 @@
+<template>
+    <div class="container-outer">
+        <div class="container">
+            <section class="slds-text-align_center">
+                <h3 class="margin-0px-auto animation-01">Welcome to</h3>
+                <h1 class="animation-02 slds-var-m-top_large">Eddy Chan&#39;s Portfolio</h1>
+                <h3 class="animation-03 slds-var-m-top_large">Salesforce Developer</h3>
+
+                <div class="animation-03 slds-var-m-top_large">
+                    <img src={imageClaudeArchitectFoundationsBadge} alt="Claude Architect Foundations Badge" class="img-badge">
+                    <img src={imageSalesforcePlatformDeveloperBadge} alt="Salesforce Certified Platform Developer Badge" class="img-badge">
+                    <img src={imageSalesforcePlatformAppBuilderBadge} alt="Salesforce Certified Platform App Builder Badge" class="img-badge">
+                    <img src={imageSalesforcePlatformAdminBadge} alt="Salesforce Certified Platform Administrator Badge" class="img-badge">
+                    <img src={imageSalesforceAgentforceSpecialistBadge} alt="Salesforce Certified Agentforce Specialist Badge" class="img-badge">
+                </div>
+
+                <c-contact-me class="animation-03"></c-contact-me>
+
+                <div class="container-img-my-trailmoji animation-03">
+                    <img src={imageMyTrailmoji} alt="mytrailmoji">
+                </div>
+
+                <p class="animation-03">See links at the bottom of the page</p>
+
+                <div class="animation-03">
+                    <h1 class="arrow-down">&darr;</h1>
+                </div>
+            </section>
+        </div>
+
+        <div class="tooltip">
+            <button type="button" class="back-to-top" onclick={scrollBackToTop}>
+                <label>
+                    &uarr;
+
+                    <span class="tooltip-text slds-text-align_center">Back To Top</span>
+                </label>
+            </button>
+        </div>
+    </div>
+</template>

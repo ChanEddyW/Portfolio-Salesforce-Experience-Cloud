@@ -1,0 +1,150 @@
+<template>
+    <div class="container-outer">
+        <div class="container">
+            <h1 class="slds-text-align_center">Education</h1>
+
+            <div class="container-collapsible-button slds-var-m-top_large">
+                <button type="button" class="collapsible-button" onclick={collapseAll}>
+                    <label>Collapse All</label>
+                </button>
+
+                <button type="button" class="collapsible-button" onclick={expandAll}>
+                    <label>Expand All</label>
+                </button>
+            </div>
+
+            <section class="slds-var-m-top_large">
+                <h3 class="collapsible-heading">1. Anthropic</h3>
+
+                <div class="collapsible-content">
+                    <a href="https://credly.com/badges/c5c275f7-279f-4496-a5c2-d3cd9379c3ad" target="_blank" rel="noopener noreferrer">
+                        <div class="container-img">
+                            <img src={imageClaudeArchitectFoundationsCert} alt="Claude Architect Foundations Cert" class="img-screenshot img-link">
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <div class="border-bottom"></div>
+
+            <section>
+                <h3 class="collapsible-heading">2. Salesforce</h3>
+
+                <div class="collapsible-content">
+                    <a href="https://trailhead.salesforce.com/en/credentials/verification" target="_blank" rel="noopener noreferrer">
+                        <div class="container-img">
+                            <img src={imageSalesforcePlatformDeveloperCert} alt="Salesforce Platform Developer Cert" class="img-screenshot img-link">
+                            <br>
+                            <img src={imageSalesforcePlatformAppBuilderCert} alt="Salesforce Platform App Builder Cert" class="img-screenshot img-link slds-var-m-top_large">
+                            <br>
+                            <img src={imageSalesforcePlatformAdminCert} alt="Salesforce Platform Administrator Cert" class="img-screenshot img-link slds-var-m-top_large">
+                            <br>
+                            <img src={imageSalesforceAgentforceSpecialistCert} alt="Salesforce Agentforce Specialist Cert" class="img-screenshot img-link slds-var-m-top_large">
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <div class="border-bottom"></div>
+
+            <section>
+                <h3 class="collapsible-heading">3. Cloud Code Academy &mdash; Salesforce Developer Kickstart</h3>
+
+                <div class="collapsible-content">
+                    <a href="https://linkedin.com/posts/chaneddyw_cloud-code-academy-salesforce-developer-kickstart-activity-7202322987528650755-yWId" target="_blank" rel="noopener noreferrer">
+                        <div class="container-img">
+                            <img src={imageCloudCodeAcademyCert} alt="Cloud Code Academy &mdash; Salesforce Developer Kickstart Cert" class="img-screenshot img-link">
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <div class="border-bottom"></div>
+
+            <section>
+                <h3 class="collapsible-heading">4. Camp Apex</h3>
+
+                <div class="collapsible-content">
+                    <p class="slds-text-align_left">Projects</p>
+
+                    <div class="container-img">
+                        <img src={imageCampApexProjects} alt="Camp Apex Projects" class="img-screenshot">
+                    </div>
+
+                    <a href="https://github.com/ChanEddyW/Camp-Apex-Green-Guardian" target="_blank" rel="noopener noreferrer">
+                        <div class="container-img">
+                            <img src={imageCampApexProjectGreenGuardian} alt="Camp Apex &rarr; Green Guardian project" class="img-screenshot img-link">
+                        </div>
+                    </a>
+
+                    <a href="https://github.com/ChanEddyW/Camp-Apex-EventCloud" target="_blank" rel="noopener noreferrer">
+                        <div class="container-img">
+                            <img src={imageCampApexProjectEventCloud} alt="Camp Apex &rarr; Event Cloud project" class="img-screenshot img-link">
+                        </div>
+                    </a>
+
+                    <p class="slds-text-align_left">Courses</p>
+
+                    <div class="container-img">
+                        <img src={imageCampApexCourseApexFundamentals} alt="Camp Apex Course &rarr; Apex Fundamentals" class="img-screenshot">
+                        <br>
+                        <img src={imageCampApexCourseDeepDive} alt="Camp Apex Course &rarr; Deep Dive" class="img-screenshot slds-var-m-top_large">
+                        <br>
+                        <img src={imageCampApexCourseOOP} alt="Camp Apex Course &rarr; OOP" class="img-screenshot slds-var-m-top_large">
+                        <br>
+                        <img src={imageCampApexCourseSOQL} alt="Camp Apex Course &rarr; SOQL" class="img-screenshot slds-var-m-top_large">
+                        <br>
+                        <img src={imageCampApexCourseDML} alt="Camp Apex Course &rarr; DML" class="img-screenshot slds-var-m-top_large">
+                    </div>
+                </div>
+            </section>
+
+            <div class="border-bottom"></div>
+
+            <section>
+                <h3 class="collapsible-heading">5. Apex Sandbox</h3>
+
+                <div class="collapsible-content">
+                    <a href="https://github.com/ChanEddyW/ApexSandbox.io-Solution" target="_blank" rel="noopener noreferrer">
+                        <div class="container-img">
+                            <img src={imageApexSandbox} alt="Apex Sandbox" class="img-screenshot img-link">
+                        </div>
+                    </a>
+                </div>
+            </section>
+
+            <div class="border-bottom"></div>
+
+            <section>
+                <h3 class="collapsible-heading">6. College and Graduate School</h3>
+
+                <div class="collapsible-content">
+                    <div class="container-img">
+                        <img src={imageDiploma2016} alt="Master of Science Diploma" class="img-screenshot">
+                        <img src={imageDiploma2015} alt="Bachelor of Science Diploma" class="img-screenshot slds-var-m-top_large">
+                    </div>
+                </div>
+            </section>
+
+            <div class="container-collapsible-button slds-var-m-top_large">
+                <button type="button" class="collapsible-button" onclick={collapseAll}>
+                    <label>Collapse All</label>
+                </button>
+
+                <button type="button" class="collapsible-button" onclick={expandAll}>
+                    <label>Expand All</label>
+                </button>
+            </div>
+        </div>
+
+        <div class="tooltip">
+            <button type="button" class="back-to-top" onclick={scrollBackToTop}>
+                <label>
+                    &uarr;
+
+                    <span class="tooltip-text slds-text-align_center">Back To Top</span>
+                </label>
+            </button>
+        </div>
+    </div>
+</template>

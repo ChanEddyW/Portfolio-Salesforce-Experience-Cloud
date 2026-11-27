@@ -1,0 +1,1 @@
+SELECT Id, DeveloperName, Name, Email, Type, OwnerId, RelatedId, CreatedDate FROM Group ORDER BY CreatedDate ASC

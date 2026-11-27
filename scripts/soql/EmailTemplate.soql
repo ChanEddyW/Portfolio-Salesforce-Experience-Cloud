@@ -1,0 +1,1 @@
+SELECT Id, DeveloperName, Name, Subject, Body, FolderName, IsActive, FolderId, OwnerId, CreatedDate FROM EmailTemplate ORDER BY CreatedDate ASC
